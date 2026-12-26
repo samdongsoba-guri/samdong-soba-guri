@@ -11,6 +11,7 @@
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/hero-food.jpg</image:loc></image:image>
     <image:image>
       <image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/hero-entrance-1600.jpg</image:loc>
       <image:title>삼동소바 구리롯데캐슬점 입구와 森 삼동소바 간판</image:title>
@@ -28,4 +29,6 @@
       <image:title>삼동소바 셀프바 (양접시·돈카츠 소스·아기수저)</image:title>
     </image:image>
   </url>
+  <url><loc>https://samdongsoba-guri.github.io/samdong-soba-guri/menu.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
+
