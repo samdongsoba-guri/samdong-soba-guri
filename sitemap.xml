@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  삼동소바 구리롯데캐슬점 공식 안내 페이지 — sitemap.xml
+  배포 주소: https://samdongsoba-guri.github.io/samdong-soba-guri/ (GitHub Pages)
+  배포 후 Google Search Console·네이버 서치어드바이저에 이 주소를 제출합니다.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://samdongsoba-guri.github.io/samdong-soba-guri/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/hero-entrance-1600.jpg</image:loc>
+      <image:title>삼동소바 구리롯데캐슬점 입구와 森 삼동소바 간판</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/interior-1100.jpg</image:loc>
+      <image:title>삼동소바 구리롯데캐슬점 홀 내부 (森 간판과 원목 테이블)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/family-1200.jpg</image:loc>
+      <image:title>삼동소바 구리롯데캐슬점 창가 좌석과 유아의자</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/selfbar-1100.jpg</image:loc>
+      <image:title>삼동소바 셀프바 (양접시·돈카츠 소스·아기수저)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/hairtie-800.jpg</image:loc>
+      <image:title>삼동소바 구리롯데캐슬점 머리끈 비치</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/candy-800.jpg</image:loc>
+      <image:title>삼동소바 구리롯데캐슬점 후식 사탕 바구니</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://samdongsoba-guri.github.io/samdong-soba-guri/images/hotpack-800.jpg</image:loc>
+      <image:title>삼동소바 구리롯데캐슬점 영하의 날 핫팩 나눔</image:title>
+    </image:image>
+  </url>
+</urlset>
